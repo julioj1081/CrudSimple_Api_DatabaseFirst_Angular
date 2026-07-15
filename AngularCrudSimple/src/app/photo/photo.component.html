@@ -1,97 +1,239 @@
-<h2>CRUD Fotos</h2>
+<style>
+  body {
+    background: #f5f7fb;
+    font-family: Arial, Helvetica, sans-serif;
+  }
 
-<div>
+  .container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+  }
 
-    <label>Nombre</label>
+  .card,
+  .table-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.1);
+    margin-bottom: 30px;
+  }
 
-    <input
-        type="text"
-        [(ngModel)]="photo.nombre">
+  h2 {
+    margin-bottom: 20px;
+    color: #333;
+  }
 
-</div>
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+  }
 
-<div>
+  label {
+    font-weight: bold;
+    margin-bottom: 6px;
+  }
 
-    <label>Descripción</label>
+  input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: .3s;
+  }
 
-    <input
-        type="text"
-        [(ngModel)]="photo.descripcion">
+    input:focus {
+      border-color: #1976d2;
+      outline: none;
+      box-shadow: 0 0 5px rgba(25,118,210,.4);
+    }
 
-</div>
+  .preview {
+    text-align: center;
+    margin: 20px 0;
+  }
 
-<div>
+    .preview img {
+      width: 220px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 2px solid #ddd;
+    }
 
-    <label>Url</label>
+  .buttons {
+    display: flex;
+    gap: 10px;
+  }
 
-    <input
-        type="text"
-        [(ngModel)]="photo.url">
+  .btn {
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+    font-size: 15px;
+    transition: .3s;
+  }
 
-</div>
+  .btn-primary {
+    background: #1976d2;
+  }
 
-<br>
+    .btn-primary:hover {
+      background: #125ea8;
+    }
 
-<button (click)="guardar()">
+  .btn-secondary {
+    background: #757575;
+  }
 
-    {{ editado ? 'Actualizar' : 'Guardar' }}
+    .btn-secondary:hover {
+      background: #5b5b5b;
+    }
 
-</button>
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
 
-<button (click)="limpiar()">
-    Nuevo
-</button>
+  thead {
+    background: #1976d2;
+    color: white;
+  }
 
-<hr>
+  th,
+  td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+  }
 
-<table border="1">
+  tbody tr:hover {
+    background: #f3f7fc;
+  }
 
-    <thead>
+  .miniatura {
+    width: 90px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
 
+  .btn-edit,
+  .btn-delete {
+    border: none;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 2px;
+  }
+
+  .btn-edit {
+    background: #ff9800;
+  }
+
+    .btn-edit:hover {
+      background: #e68900;
+    }
+
+  .btn-delete {
+    background: #e53935;
+  }
+
+    .btn-delete:hover {
+      background: #c62828;
+    }
+</style>
+
+<div class="container">
+  <div class="card">
+    <h2>{{ editado ? 'Editar Foto' : 'Nueva Foto' }}</h2>
+
+    <div class="form-group">
+      <label>Nombre</label>
+      <input type="text"
+             [(ngModel)]="photo.nombre"
+             placeholder="Ingrese el nombre">
+    </div>
+
+    <div class="form-group">
+      <label>Descripción</label>
+      <input type="text"
+             [(ngModel)]="photo.descripcion"
+             placeholder="Ingrese la descripción">
+    </div>
+
+    <div class="form-group">
+      <label>URL de la imagen</label>
+      <input type="text"
+             [(ngModel)]="photo.url"
+             placeholder="https://...">
+    </div>
+
+    <div class="preview" *ngIf="photo.url">
+      <img [src]="photo.url" alt="Vista previa">
+    </div>
+
+    <div class="buttons">
+      <button class="btn btn-primary" (click)="guardar()">
+        {{ editado ? 'Actualizar' : 'Guardar' }}
+      </button>
+
+      <button class="btn btn-secondary" (click)="limpiar()">
+        Nuevo
+      </button>
+    </div>
+  </div>
+
+  <div class="table-card">
+
+    <h2>Listado de Fotos</h2>
+
+    <table>
+
+      <thead>
         <tr>
-
-            <th>Id</th>
-            <th>Nombre</th>
-            <th>Descripción</th>
-            <th>Imagen</th>
-            <th>Acciones</th>
-
+          <th>ID</th>
+          <th>Nombre</th>
+          <th>Descripción</th>
+          <th>Imagen</th>
+          <th>Acciones</th>
         </tr>
+      </thead>
 
-    </thead>
-
-    <tbody>
+      <tbody>
 
         <tr *ngFor="let p of photos">
 
-            <td>{{p.idPhoto}}</td>
+          <td>{{p.idPhoto}}</td>
 
-            <td>{{p.nombre}}</td>
+          <td>{{p.nombre}}</td>
 
-            <td>{{p.descripcion}}</td>
+          <td>{{p.descripcion}}</td>
 
-            <td>
+          <td>
+            <img class="miniatura" [src]="p.url">
+          </td>
 
-                <img
-                    [src]="p.url"
-                    width="100">
+          <td>
+            <button class="btn-edit" (click)="editar(p)">
+              Editar
+            </button>
 
-            </td>
-
-            <td>
-
-                <button (click)="editar(p)">
-                    Editar
-                </button>
-
-                <button (click)="eliminar(p.idPhoto)">
-                    Eliminar
-                </button>
-
-            </td>
+            <button class="btn-delete" (click)="eliminar(p.idPhoto)">
+              Eliminar
+            </button>
+          </td>
 
         </tr>
 
-    </tbody>
+      </tbody>
 
-</table>
+    </table>
+
+  </div>
+
+</div>

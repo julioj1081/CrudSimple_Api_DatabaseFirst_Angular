@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E6AF165A-68E4-2C3C-5140-C85AB5DC2A95}|WebApiAngular\\WebApiAngular.csproj|c:\\users\\julio\\source\\repos\\webapiangular\\webapiangular\\pasos.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{E6AF165A-68E4-2C3C-5140-C85AB5DC2A95}|WebApiAngular\\WebApiAngular.csproj|solutionrelative:webapiangular\\pasos.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{13C658A5-3B99-534F-83BA-8B59797AE630}|AngularCrudSimple\\AngularCrudSimple.esproj|c:\\users\\julio\\source\\repos\\webapiangular\\angularcrudsimple\\src\\app\\photo\\photo.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13C658A5-3B99-534F-83BA-8B59797AE630}|AngularCrudSimple\\AngularCrudSimple.esproj|solutionrelative:angularcrudsimple\\src\\app\\photo\\photo.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E6AF165A-68E4-2C3C-5140-C85AB5DC2A95}|WebApiAngular\\WebApiAngular.csproj|c:\\users\\julio\\source\\repos\\webapiangular\\webapiangular\\models\\viewmodel\\photos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E6AF165A-68E4-2C3C-5140-C85AB5DC2A95}|WebApiAngular\\WebApiAngular.csproj|solutionrelative:webapiangular\\models\\viewmodel\\photos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{13C658A5-3B99-534F-83BA-8B59797AE630}|AngularCrudSimple\\AngularCrudSimple.esproj|c:\\users\\julio\\source\\repos\\webapiangular\\angularcrudsimple\\src\\app\\photo\\photo.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{13C658A5-3B99-534F-83BA-8B59797AE630}|AngularCrudSimple\\AngularCrudSimple.esproj|solutionrelative:angularcrudsimple\\src\\app\\photo\\photo.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E6AF165A-68E4-2C3C-5140-C85AB5DC2A95}|WebApiAngular\\WebApiAngular.csproj|c:\\users\\julio\\source\\repos\\webapiangular\\webapiangular\\controllers\\fotocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E6AF165A-68E4-2C3C-5140-C85AB5DC2A95}|WebApiAngular\\WebApiAngular.csproj|solutionrelative:webapiangular\\controllers\\fotocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{13C658A5-3B99-534F-83BA-8B59797AE630}|AngularCrudSimple\\AngularCrudSimple.esproj|c:\\users\\julio\\source\\repos\\webapiangular\\angularcrudsimple\\src\\services\\apiservice.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{13C658A5-3B99-534F-83BA-8B59797AE630}|AngularCrudSimple\\AngularCrudSimple.esproj|solutionrelative:angularcrudsimple\\src\\services\\apiservice.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13C658A5-3B99-534F-83BA-8B59797AE630}|AngularCrudSimple\\AngularCrudSimple.esproj|c:\\users\\julio\\source\\repos\\webapiangular\\angularcrudsimple\\src\\models\\photo.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{13C658A5-3B99-534F-83BA-8B59797AE630}|AngularCrudSimple\\AngularCrudSimple.esproj|solutionrelative:angularcrudsimple\\src\\models\\photo.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -21,46 +25,65 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 200,
+          "DockedWidth": 58,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Photo.ts",
+              "DocumentMoniker": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\AngularCrudSimple\\src\\Models\\Photo.ts",
+              "RelativeDocumentMoniker": "AngularCrudSimple\\src\\Models\\Photo.ts",
+              "ToolTip": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\AngularCrudSimple\\src\\Models\\Photo.ts",
+              "RelativeToolTip": "AngularCrudSimple\\src\\Models\\Photo.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-07-15T19:00:34.084Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 342,
           "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Pasos.txt",
-              "DocumentMoniker": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\WebApiAngular\\Pasos.txt",
-              "RelativeDocumentMoniker": "WebApiAngular\\Pasos.txt",
-              "ToolTip": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\WebApiAngular\\Pasos.txt",
-              "RelativeToolTip": "WebApiAngular\\Pasos.txt",
-              "ViewState": "AgIAAFoAAAAAAAAAAAAAAIIAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-07-15T18:44:17.729Z",
+              "Title": "photo.component.html",
+              "DocumentMoniker": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\AngularCrudSimple\\src\\app\\photo\\photo.component.html",
+              "RelativeDocumentMoniker": "AngularCrudSimple\\src\\app\\photo\\photo.component.html",
+              "ToolTip": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\AngularCrudSimple\\src\\app\\photo\\photo.component.html",
+              "RelativeToolTip": "AngularCrudSimple\\src\\app\\photo\\photo.component.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-07-15T19:04:45.791Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Photos.cs",
-              "DocumentMoniker": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\WebApiAngular\\Models\\ViewModel\\Photos.cs",
-              "RelativeDocumentMoniker": "WebApiAngular\\Models\\ViewModel\\Photos.cs",
-              "ToolTip": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\WebApiAngular\\Models\\ViewModel\\Photos.cs",
-              "RelativeToolTip": "WebApiAngular\\Models\\ViewModel\\Photos.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-15T18:44:09.684Z",
+              "Title": "photo.component.ts",
+              "DocumentMoniker": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\AngularCrudSimple\\src\\app\\photo\\photo.component.ts",
+              "RelativeDocumentMoniker": "AngularCrudSimple\\src\\app\\photo\\photo.component.ts",
+              "ToolTip": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\AngularCrudSimple\\src\\app\\photo\\photo.component.ts",
+              "RelativeToolTip": "AngularCrudSimple\\src\\app\\photo\\photo.component.ts",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwCsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-07-15T19:01:27.215Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "FotoController.cs",
-              "DocumentMoniker": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\WebApiAngular\\Controllers\\FotoController.cs",
-              "RelativeDocumentMoniker": "WebApiAngular\\Controllers\\FotoController.cs",
-              "ToolTip": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\WebApiAngular\\Controllers\\FotoController.cs",
-              "RelativeToolTip": "WebApiAngular\\Controllers\\FotoController.cs",
-              "ViewState": "AgIAADYAAAAAAAAAAAAYwEoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-15T18:42:22.786Z",
+              "Title": "ApiService.ts",
+              "DocumentMoniker": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\AngularCrudSimple\\src\\Services\\ApiService.ts",
+              "RelativeDocumentMoniker": "AngularCrudSimple\\src\\Services\\ApiService.ts",
+              "ToolTip": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\AngularCrudSimple\\src\\Services\\ApiService.ts",
+              "RelativeToolTip": "AngularCrudSimple\\src\\Services\\ApiService.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-07-15T19:00:35.039Z",
               "EditorCaption": ""
             }
           ]
