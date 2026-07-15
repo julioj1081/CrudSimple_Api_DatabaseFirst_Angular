@@ -1,0 +1,143 @@
+
+Paso 1: 
+Ingresar al program.cs y agregar las nuggets:
+//dotnet package add Microsoft.AspNetCore.OpenApi
+//dotnet package add Microsoft.EntityFrameworkCore
+//dotnet package add Microsoft.EntityFrameworkCore.SqlServer
+//dotnet package add Microsoft.EntityFrameworkCore.Tools
+//dotnet package add Swashbuckle.AspNetCore
+//dotnet package add Microsoft.EntityFrameworkCore.Design
+
+
+Agregar en program.cs
+
+builder.Services.AddOpenApi();
+//Agregar
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
+
+
+//Agregar cors
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("*", policy =>
+    {
+        policy.AllowAnyOrigin().AllowAnyHeader().AllowAnyMethod();
+    });
+});
+
+var app = builder.Build();
+//*********************************** Agregar
+if (app.Environment.IsDevelopment())
+{
+    app.MapOpenApi();
+    app.UseSwagger();
+    app.UseSwaggerUI();
+}
+
+//Enable cors
+app.UseCors("*");
+
+Paso 2:
+//Agregar la conexion en el appsettings.json
+"ConnectionStrings": {
+    "DefaultConnection": "Server=ALBERTO;Database=FotosCrud;Trusted_Connection=True;TrustServerCertificate=True;"
+  },
+
+Paso 3: 
+Crear la carpeta Models y crear la clase como viene en la tabla sql.
+o Agregar carpeta Models y agregar una carpeta ViewModel
+
+ejecutar el comando: 
+PM> Scaffold-DbContext "Server=ALBERTO;Database=FotosCrud;Trusted_Connection=True;TrustServerCertificate=True;" Microsoft.EntityFrameworkCore.SqlServer -OutputDir Models
+
+
+Paso 4:
+Agregar la conexion en Program.cs
+var connection = builder.Configuration.GetConnectionString("DefaultConnection");
+builder.Services.AddDbContext<FotosCrudContext>(options =>
+{
+    options.UseSqlServer(connection);
+});
+
+var app = builder.Build();
+
+
+Redireccionar a swagger
+
+// Redireccionar la raíz a Swagger
+app.MapGet("/", () => Results.Redirect("/swagger"));
+
+app.Run();
+
+Paso 5:
+Si no abre automaticamente al ejecutar la api cambiar el launchSettings.json
+de 
+"launchBrowser": false,
+a 
+"launchBrowser": true,
+
+
+Paso 6 crear un PhotoServices y una carpeta Services
+
+    public class PhotoServices
+    {
+        private readonly FotosCrudContext _context;
+        public PhotoServices(FotosCrudContext fotosCrudContext)
+        {
+            _context = fotosCrudContext;
+        }
+
+        public async Task<bool> InsertFoto(Models.ViewModel.Photos photos)
+        {
+            var entity = new Photo()
+            {
+                Nombre = photos.Nombre,
+                Descripcion = photos.Descripcion,
+                IdPhoto = photos.IdPhoto,
+                Url = photos.Url,
+            };
+            
+            await _context.Photos.AddRangeAsync(entity);
+            var result = await _context.SaveChangesAsync();
+            return result > 0;
+        }
+    }
+
+    Agregar el service en Program.cs
+    builder.Services.AddSwaggerGen();
+
+    //Agregar service photos
+    builder.Services.AddScoped<PhotoServices>();
+
+Paso 7 crear un controller: PhotoController
+
+    [ApiController]
+    [Route("api/[controller]")]
+    public class FotoController : ControllerBase
+    {
+
+        //Ver clases services para ver como llamar las demas operaciones
+        private readonly PhotoServices _photoService;
+
+        public FotoController(PhotoServices photoServices)
+        {
+            _photoService = photoServices;
+        }
+
+        [HttpPost("CreatePhoto")]
+        public async Task<ActionResult<bool>> Create([FromBody] Models.ViewModel.Photos model)
+        {
+            try
+            {
+                if (!ModelState.IsValid)
+                    return BadRequest("Se encontraron campos vacíos");
+
+                return await _photoService.InsertFoto(model);
+            }
+            catch (Exception ex)
+            {
+                return BadRequest(new {Error = ex.Message, model});
+            }
+        }
+    }

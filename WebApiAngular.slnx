@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="AngularCrudSimple/AngularCrudSimple.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="WebApiAngular/WebApiAngular.csproj" />
+</Solution>

@@ -1,0 +1,1 @@
+C:\Users\julio\source\repos\WebApiAngular\AngularCrudSimple\obj\Debug\AngularCrudSimple.esproj.CoreCompileInputs.cache

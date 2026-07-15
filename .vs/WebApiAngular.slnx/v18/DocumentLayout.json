@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6AF165A-68E4-2C3C-5140-C85AB5DC2A95}|WebApiAngular\\WebApiAngular.csproj|c:\\users\\julio\\source\\repos\\webapiangular\\webapiangular\\controllers\\fotocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6AF165A-68E4-2C3C-5140-C85AB5DC2A95}|WebApiAngular\\WebApiAngular.csproj|solutionrelative:webapiangular\\controllers\\fotocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6AF165A-68E4-2C3C-5140-C85AB5DC2A95}|WebApiAngular\\WebApiAngular.csproj|c:\\users\\julio\\source\\repos\\webapiangular\\webapiangular\\pasos.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E6AF165A-68E4-2C3C-5140-C85AB5DC2A95}|WebApiAngular\\WebApiAngular.csproj|solutionrelative:webapiangular\\pasos.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6AF165A-68E4-2C3C-5140-C85AB5DC2A95}|WebApiAngular\\WebApiAngular.csproj|c:\\users\\julio\\source\\repos\\webapiangular\\webapiangular\\models\\viewmodel\\photos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6AF165A-68E4-2C3C-5140-C85AB5DC2A95}|WebApiAngular\\WebApiAngular.csproj|solutionrelative:webapiangular\\models\\viewmodel\\photos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Pasos.txt",
+              "DocumentMoniker": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\WebApiAngular\\Pasos.txt",
+              "RelativeDocumentMoniker": "WebApiAngular\\Pasos.txt",
+              "ToolTip": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\WebApiAngular\\Pasos.txt",
+              "RelativeToolTip": "WebApiAngular\\Pasos.txt",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAIIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-07-15T18:44:17.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Photos.cs",
+              "DocumentMoniker": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\WebApiAngular\\Models\\ViewModel\\Photos.cs",
+              "RelativeDocumentMoniker": "WebApiAngular\\Models\\ViewModel\\Photos.cs",
+              "ToolTip": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\WebApiAngular\\Models\\ViewModel\\Photos.cs",
+              "RelativeToolTip": "WebApiAngular\\Models\\ViewModel\\Photos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T18:44:09.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FotoController.cs",
+              "DocumentMoniker": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\WebApiAngular\\Controllers\\FotoController.cs",
+              "RelativeDocumentMoniker": "WebApiAngular\\Controllers\\FotoController.cs",
+              "ToolTip": "C:\\Users\\julio\\source\\repos\\WebApiAngular\\WebApiAngular\\Controllers\\FotoController.cs",
+              "RelativeToolTip": "WebApiAngular\\Controllers\\FotoController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T18:42:22.786Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

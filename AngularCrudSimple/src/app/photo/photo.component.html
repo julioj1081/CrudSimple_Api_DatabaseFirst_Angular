@@ -1,0 +1,97 @@
+<h2>CRUD Fotos</h2>
+
+<div>
+
+    <label>Nombre</label>
+
+    <input
+        type="text"
+        [(ngModel)]="photo.nombre">
+
+</div>
+
+<div>
+
+    <label>Descripción</label>
+
+    <input
+        type="text"
+        [(ngModel)]="photo.descripcion">
+
+</div>
+
+<div>
+
+    <label>Url</label>
+
+    <input
+        type="text"
+        [(ngModel)]="photo.url">
+
+</div>
+
+<br>
+
+<button (click)="guardar()">
+
+    {{ editado ? 'Actualizar' : 'Guardar' }}
+
+</button>
+
+<button (click)="limpiar()">
+    Nuevo
+</button>
+
+<hr>
+
+<table border="1">
+
+    <thead>
+
+        <tr>
+
+            <th>Id</th>
+            <th>Nombre</th>
+            <th>Descripción</th>
+            <th>Imagen</th>
+            <th>Acciones</th>
+
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+        <tr *ngFor="let p of photos">
+
+            <td>{{p.idPhoto}}</td>
+
+            <td>{{p.nombre}}</td>
+
+            <td>{{p.descripcion}}</td>
+
+            <td>
+
+                <img
+                    [src]="p.url"
+                    width="100">
+
+            </td>
+
+            <td>
+
+                <button (click)="editar(p)">
+                    Editar
+                </button>
+
+                <button (click)="eliminar(p.idPhoto)">
+                    Eliminar
+                </button>
+
+            </td>
+
+        </tr>
+
+    </tbody>
+
+</table>
